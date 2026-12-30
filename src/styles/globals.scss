@@ -23,6 +23,23 @@ body {
   line-height: 1.6;
 }
 
+section[id],
+footer[id] {
+  scroll-margin-top: 84px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 ::selection {
   background: rgba(24, 224, 247, 0.2);
   color: var(--color-cyan);

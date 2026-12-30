@@ -1,0 +1,29 @@
+# ESGAntall — Full-stack Developer & AI Integration Portfolio
+
+> Official developer portfolio of **ESGAntall** (also known as **ESG Antall**), the personal brand of **Nguyễn Hoàng Gia Thức** (Nguyen Hoang Gia Thuc), a Full-stack Developer & AI Integration Engineer based in Ho Chi Minh City, Vietnam.
+
+## Identity
+- Brand: ESGAntall (ESG Antall)
+- Name: Nguyễn Hoàng Gia Thức (Nguyen Hoang Gia Thuc)
+- Role: Full-stack Developer & AI Integration Engineer
+- Location: Ho Chi Minh City, Vietnam
+- Languages: Vietnamese (vi-VN), English (en-US)
+- Website: https://esgantall.github.io
+- GitHub: https://github.com/ESGAntall
+- Repository: https://github.com/ESGAntall/esgantall.github.io
+
+## Core Expertise
+- Frontend & UI Architecture: Next.js 14 App Router, React 18, TypeScript (strict), Atomic Design, SCSS Modules, CSS Custom Properties, Semantic HTML5
+- Backend & System Design: Node.js, REST API & Route Handlers, Server-Sent Events (SSE), Edge Runtime, System Design, Static Export (SSG), GitHub Actions CI/CD
+- AI & LLM Engineering: Anthropic Claude API, AI Integration, Streaming Chat UX, Prompt Engineering, AI/UI Layer Separation
+- Technical SEO & Delivery: Schema.org JSON-LD (`@graph`), Open Graph, Twitter Cards, Sitemap XML, Robots.txt, Core Web Vitals, Web Accessibility (a11y)
+
+## Key Pages
+- [Home / Portfolio](https://esgantall.github.io): Overview, About (`#about`), Skills (`#skills`), Featured Projects (`#projects`), FAQ (`#faq`), and Contact (`#contact`)
+- [AI Chat Assistant](https://esgantall.github.io/chat): Interactive bilingual conversational assistant powered by Anthropic Claude streaming architecture
+
+## Featured Work
+- **ESGAntall AI Portfolio & Streaming Chat**: Next.js 14 dark-tech portfolio with Atomic Design, static export on GitHub Pages, and SSE AI chat UX.
+- **High-Speed SEO & Structured Data Web Architecture**: Static-first multi-keyword bilingual SEO implementation using linked `@graph` JSON-LD (`WebSite`, `Person`, `ProfilePage`, `ItemList`, `FAQPage`, `BreadcrumbList`).
+- **Dark-Tech Atomic Design System**: Standardized 4-file component structure with tokenized CSS variables, Space Grotesk & JetBrains Mono typography.
+- **Server-Side AI Orchestration & Streaming UX**: Isolated server-side AI layer (`src/ai/`) streaming Claude responses without exposing credentials to the browser.
