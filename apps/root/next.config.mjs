@@ -6,11 +6,23 @@ const isStaticExport = isProd && !isVercel;
 const cleanOrigin = (value) => (value ? value.trim().replace(/\/+$/, '') : '');
 
 const VERCEL_SUB_APP_ORIGINS = [
-  ['/ui', cleanOrigin(process.env.UI_SHOWCASE_URL)],
-  ['/demos/ai-rag-studio', cleanOrigin(process.env.DEMO_RAG_URL)],
-  ['/demos/ai-agent-flow', cleanOrigin(process.env.DEMO_AGENT_URL)],
-  ['/demos/taskflow-realtime', cleanOrigin(process.env.DEMO_TASKFLOW_URL)],
-  ['/demos/pulse-analytics', cleanOrigin(process.env.DEMO_ANALYTICS_URL)],
+  ['/ui', cleanOrigin(process.env.UI_SHOWCASE_URL || 'https://esgantall-ui.vercel.app')],
+  [
+    '/demos/ai-rag-studio',
+    cleanOrigin(process.env.DEMO_RAG_URL || 'https://esgantall-ai-rag-studio.vercel.app'),
+  ],
+  [
+    '/demos/ai-agent-flow',
+    cleanOrigin(process.env.DEMO_AGENT_URL || 'https://esgantall-ai-agent-flow.vercel.app'),
+  ],
+  [
+    '/demos/taskflow-realtime',
+    cleanOrigin(process.env.DEMO_TASKFLOW_URL || 'https://esgantall-taskflow-realtime.vercel.app'),
+  ],
+  [
+    '/demos/pulse-analytics',
+    cleanOrigin(process.env.DEMO_ANALYTICS_URL || 'https://esgantall-pulse-analytics.vercel.app'),
+  ],
 ].filter(([, origin]) => Boolean(origin));
 
 const nextConfig = {

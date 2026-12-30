@@ -12,7 +12,7 @@ async function bootstrap() {
 
   const allowedOrigins = (
     process.env.CORS_ORIGINS ||
-    'https://esgantall.vercel.app,https://esgantall.github.io,http://localhost:3000,http://localhost:3001,http://localhost:3002,http://localhost:3003,http://localhost:3004,http://localhost:3005'
+    'https://esgantall.vercel.app,https://esgantall-ui.vercel.app,https://esgantall-ai-rag-studio.vercel.app,https://esgantall-ai-agent-flow.vercel.app,https://esgantall-taskflow-realtime.vercel.app,https://esgantall-pulse-analytics.vercel.app,https://esgantall.github.io,http://localhost:3000,http://localhost:3001,http://localhost:3002,http://localhost:3003,http://localhost:3004,http://localhost:3005'
   )
     .split(',')
     .map((o) => o.trim())
