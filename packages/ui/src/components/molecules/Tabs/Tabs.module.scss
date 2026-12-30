@@ -1,0 +1,48 @@
+@use '../../../styles/mixins' as m;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.list {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.tab {
+  padding: var(--space-2) var(--space-4);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+
+  @include m.focus-ring;
+
+  &:hover {
+    color: var(--color-text);
+  }
+
+  &[data-active='true'] {
+    background: var(--color-bg-surface);
+    color: var(--color-cyan);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+.panel {
+  animation: esgFadeIn 0.16s ease;
+}

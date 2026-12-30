@@ -1,0 +1,52 @@
+@use '../../../styles/mixins' as m;
+
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+
+  &[data-disabled='true'] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.track {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg-subtle);
+  cursor: pointer;
+  padding: 2px;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+
+  @include m.focus-ring;
+
+  &[data-checked='true'] {
+    background: var(--gradient-brand);
+    border-color: transparent;
+  }
+}
+
+.thumb {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background: var(--color-bg-surface);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+
+  &[data-checked='true'] {
+    transform: translateX(20px);
+  }
+}
+
+.label {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  user-select: none;
+}

@@ -1,0 +1,115 @@
+@use '../../../styles/mixins' as m;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-primary);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-base), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+
+  @include m.focus-ring;
+
+  &:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &[data-size='sm'] {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+    min-height: 34px;
+  }
+
+  &[data-size='md'] {
+    padding: var(--space-2) var(--space-5);
+    font-size: var(--text-sm);
+    min-height: 40px;
+  }
+
+  &[data-size='lg'] {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-base);
+    min-height: 46px;
+  }
+
+  &[data-variant='primary'] {
+    background: var(--gradient-brand);
+    color: var(--color-text-inverse);
+
+    &:hover {
+      box-shadow: var(--glow-blue);
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  &[data-variant='secondary'] {
+    background: var(--color-bg-surface);
+    color: var(--color-text);
+    border-color: var(--color-border-strong);
+    box-shadow: var(--shadow-sm);
+
+    &:hover {
+      background: var(--color-bg-elevated);
+      border-color: var(--color-border-hover);
+    }
+  }
+
+  &[data-variant='ghost'] {
+    background: transparent;
+    color: var(--color-text-muted);
+    border-color: transparent;
+
+    &:hover {
+      background: var(--color-bg-elevated);
+      color: var(--color-text);
+    }
+  }
+
+  &[data-variant='glow'] {
+    background: var(--color-cyan-soft);
+    color: var(--color-cyan);
+    border-color: var(--color-border-hover);
+
+    &:hover {
+      box-shadow: var(--glow-sm);
+      border-color: var(--color-cyan);
+    }
+  }
+
+  &[data-variant='danger'] {
+    background: var(--color-danger-soft);
+    color: var(--color-danger);
+    border-color: var(--color-danger);
+
+    &:hover {
+      background: var(--color-danger);
+      color: var(--color-text-inverse);
+    }
+  }
+
+  &[data-full-width='true'] {
+    width: 100%;
+  }
+}
+
+.spinner {
+  width: 15px;
+  height: 15px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: var(--radius-full);
+  animation: esgSpin 0.7s linear infinite;
+}

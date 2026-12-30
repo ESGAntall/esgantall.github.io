@@ -1,0 +1,24 @@
+@use '../../../styles/mixins' as m;
+
+.card {
+  @include m.card-surface;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-fast);
+
+  &[data-padding='none'] { padding: 0; }
+  &[data-padding='sm']   { padding: var(--space-4); }
+  &[data-padding='md']   { padding: var(--space-6); }
+  &[data-padding='lg']   { padding: var(--space-8); }
+
+  &[data-glow='true']:hover {
+    border-color: var(--color-border-hover);
+    box-shadow: var(--glow-sm), var(--shadow-md);
+  }
+
+  &[data-clickable='true'] {
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+}

@@ -1,42 +1,23 @@
 ---
-description: ESGAntall project rules — always apply
+description: ESGAntall monorepo rules — always apply
 alwaysApply: true
 ---
 
-# ESGAntall — Next.js + AI Project
+# ESGAntall Monorepo Rules
 
-## Stack
-- Next.js 14 App Router, TypeScript strict
-- SCSS Modules (no Tailwind, no CSS-in-JS)
-- Anthropic SDK (`@anthropic-ai/sdk`) — server side only
-- Fonts: Space Grotesk (UI) + JetBrains Mono (code/labels)
+## Structure
+- `apps/root`, `apps/ui-showcase`, `apps/demos/*` — Next.js 14 App Router (static export, SCSS Modules)
+- `apps/api` — NestJS + MongoDB Atlas + Multi-Provider AI + Socket.IO
+- `packages/ui` (`@esgantall/ui`) — Dual-theme Design System (Light default + Dark Tech)
+- `packages/i18n` (`@esgantall/i18n`) — EN / VI bilingual engine
+- `packages/types` (`@esgantall/types`) — Shared DTOs compiled to `dist/`
+- `packages/tsconfig` (`@esgantall/tsconfig`) — Shared TS configs
 
-## Atomic Design Structure
-```
-src/components/
-  atoms/      → Button, Input, Badge, Logo, Text
-  molecules/  → Card, ChatBubble, NavBar, InputBar
-  organisms/  → Hero, ChatPanel, Sidebar
-```
-
-Every component folder MUST have exactly 4 files:
-- `ComponentName.tsx`
-- `ComponentName.module.scss`
-- `ComponentName.types.ts`
-- `index.ts`
-
-## Brand Colors (always use CSS vars, never hardcode hex)
-```
---color-cyan:   #18E0F7   ← primary accent
---color-blue:   #2E7CFF   ← buttons, links
---color-purple: #6B3DFF   ← gradients
---color-light:  #F6F8FF   ← text
---color-dark:   #0A0E17   ← background
-```
-
-## Rules
-- Dark background ONLY — never white/light bg
-- All colors via CSS custom properties from `src/styles/_tokens.scss`
-- `'use client'` only when browser APIs or hooks are needed
-- Anthropic SDK NEVER imported in client components
-- AI logic lives exclusively in `src/ai/`
+## Hard Rules
+- Default theme on first load MUST be **Light Mode** (`[data-theme="light"]`) with **Dark Mode** toggle (`[data-theme="dark"]`).
+- ALL FE apps MUST support both **EN** and **VI** via `@esgantall/i18n`.
+- EVERY component folder MUST have all 4 files (`.tsx`, `.module.scss`, `.types.ts`, `index.ts`).
+- NEVER hardcode hex colors outside `packages/ui/src/styles/_tokens.scss`.
+- Portfolio projects without `demoUrl` MUST display ONLY description/highlights and tech skills (no demo buttons).
+- Use plain `<a href="...">` for cross-app navigation across different `basePath` apps.
+- AI SDKs & secrets live exclusively in `apps/api/src/modules/ai-core/`.

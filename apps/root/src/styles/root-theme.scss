@@ -1,0 +1,213 @@
+// ─── ESGAntall Root — Editorial Personal-Agency Theme Override ──────────
+// High-contrast WCAG AA/AAA readability, restrained monochrome palette,
+// single calm primary accent, symmetrical 1280px grid & smooth motion.
+// Scoped ONLY inside apps/root. Zero hardcoded hex in component modules.
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  // ── Restrained Single Accent (Deep Slate-Teal/Blue — crisp & calm) ──
+  --color-cyan:         #0F52BA;
+  --color-blue:         #1D4ED8;
+  --color-purple:       #1E293B;
+  --color-accent:       #0F52BA;
+  --color-accent-hover: #0B3E8C;
+  --color-accent-soft:  rgba(15, 82, 186, 0.08);
+  --color-accent-ring:  rgba(15, 82, 186, 0.24);
+
+  // ── Crisp Monochrome Surfaces ───────────────────────────────────────
+  --color-bg:           #FFFFFF;
+  --color-bg-surface:   #FFFFFF;
+  --color-bg-elevated:  #F2F4F7;
+  --color-bg-subtle:    #E4E7EC;
+  --color-bg-overlay:   rgba(255, 255, 255, 0.72);
+  --color-surface-inv:  #0B0F17;
+  --color-text-inv:     #F9FAFB;
+  --color-text-inv-mut: #CBD5E1;
+
+  // ── High-Contrast Typography (WCAG AA/AAA) ──────────────────────────
+  --color-text:         #090D16;
+  --color-text-muted:   #344054;
+  --color-text-hint:    #475467;
+  --color-text-inverse: #FFFFFF;
+
+  // ── Clean Architectural Borders ─────────────────────────────────────
+  --color-border:        #E4E7EC;
+  --color-border-hover:  #98A2B3;
+  --color-border-strong: #CBD5E1;
+
+  // ── Restrained Accent Softs & Status ────────────────────────────────
+  --color-cyan-soft:     rgba(15, 82, 186, 0.08);
+  --color-blue-soft:     rgba(29, 78, 216, 0.08);
+  --color-purple-soft:   rgba(15, 23, 42, 0.07);
+  --color-success:       #067647;
+  --color-success-soft:  rgba(6, 118, 71, 0.10);
+  --color-warning:       #B54708;
+  --color-warning-soft:  rgba(181, 71, 8, 0.10);
+  --color-danger:        #B42318;
+  --color-danger-soft:   rgba(180, 35, 24, 0.10);
+  --color-info:          #0F52BA;
+  --color-info-soft:     rgba(15, 82, 186, 0.08);
+
+  // ── Calm Gradients & Subtle Grid Backdrop ───────────────────────────
+  --gradient-brand:      linear-gradient(135deg, #090D16 0%, #0F52BA 100%);
+  --gradient-brand-soft: linear-gradient(180deg, rgba(15, 82, 186, 0.04) 0%, transparent 100%);
+  --page-bg-gradient:
+    radial-gradient(ellipse 58% 66% at 96% 42%, rgba(59, 130, 246, 0.34) 0%, rgba(125, 211, 252, 0.24) 36%, rgba(219, 234, 254, 0.14) 62%, transparent 82%),
+    radial-gradient(circle at 84% 12%, rgba(56, 189, 248, 0.22) 0%, transparent 48%),
+    radial-gradient(ellipse 46% 44% at 62% 58%, rgba(147, 197, 253, 0.16) 0%, transparent 72%);
+  --gradient-glow-bg:    radial-gradient(ellipse 55% 60% at 90% 35%, rgba(59, 130, 246, 0.18) 0%, rgba(125, 211, 252, 0.10) 45%, transparent 75%);
+  --pattern-dot:         rgba(15, 23, 42, 0.06);
+
+  // ── Subtle Editorial Shadows ────────────────────────────────────────
+  --shadow-sm:   0 1px 2px rgba(9, 13, 22, 0.05);
+  --shadow-md:   0 8px 24px rgba(9, 13, 22, 0.07);
+  --shadow-lg:   0 24px 56px rgba(9, 13, 22, 0.12);
+  --glow-sm:     0 6px 18px rgba(15, 82, 186, 0.14);
+  --glow-blue:   0 10px 28px rgba(15, 82, 186, 0.18);
+  --glow-cyan:   0 10px 28px rgba(15, 82, 186, 0.18);
+  --glow-purple: 0 10px 28px rgba(9, 13, 22, 0.16);
+
+  // ── Layout Metrics ──────────────────────────────────────────────────
+  --container-max: 1280px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  // ── Restrained Single Accent (Crisp Sky-Blue on Obsidian) ───────────
+  --color-cyan:         #60A5FA;
+  --color-blue:         #3B82F6;
+  --color-purple:       #E2E8F0;
+  --color-accent:       #60A5FA;
+  --color-accent-hover: #93C5FD;
+  --color-accent-soft:  rgba(96, 165, 250, 0.12);
+  --color-accent-ring:  rgba(96, 165, 250, 0.30);
+
+  // ── Refined Obsidian Surfaces ───────────────────────────────────────
+  --color-bg:           #0B0F17;
+  --color-bg-surface:   #111827;
+  --color-bg-elevated:  #172033;
+  --color-bg-subtle:    #1F2937;
+  --color-bg-overlay:   rgba(11, 15, 23, 0.90);
+  --color-surface-inv:  #F9FAFB;
+  --color-text-inv:     #090D16;
+  --color-text-inv-mut: #344054;
+
+  // ── High-Contrast Typography on Dark ────────────────────────────────
+  --color-text:         #F8FAFC;
+  --color-text-muted:   #CBD5E1;
+  --color-text-hint:    #94A3B8;
+  --color-text-inverse: #090D16;
+
+  // ── Subtle Crisp Borders ────────────────────────────────────────────
+  --color-border:        rgba(226, 232, 240, 0.12);
+  --color-border-hover:  rgba(96, 165, 250, 0.45);
+  --color-border-strong: rgba(226, 232, 240, 0.22);
+
+  // ── Soft Accents & Status ───────────────────────────────────────────
+  --color-cyan-soft:     rgba(96, 165, 250, 0.12);
+  --color-blue-soft:     rgba(59, 130, 246, 0.14);
+  --color-purple-soft:   rgba(226, 232, 240, 0.10);
+  --color-success:       #4ADE80;
+  --color-success-soft:  rgba(74, 222, 128, 0.12);
+  --color-warning:       #FBBF24;
+  --color-warning-soft:  rgba(251, 191, 36, 0.12);
+  --color-danger:        #F87171;
+  --color-danger-soft:   rgba(248, 113, 113, 0.12);
+  --color-info:          #60A5FA;
+  --color-info-soft:     rgba(96, 165, 250, 0.12);
+
+  // ── Calm Dark Gradients & Dot Grid ──────────────────────────────────
+  --gradient-brand:      linear-gradient(135deg, #F8FAFC 0%, #60A5FA 100%);
+  --gradient-brand-soft: linear-gradient(180deg, rgba(96, 165, 250, 0.08) 0%, transparent 100%);
+  --page-bg-gradient:    radial-gradient(ellipse 55% 45% at 88% 18%, rgba(59, 130, 246, 0.14) 0%, transparent 65%);
+  --gradient-glow-bg:    radial-gradient(circle at 50% 0%, rgba(96, 165, 250, 0.10) 0%, transparent 55%);
+  --pattern-dot:         rgba(226, 232, 240, 0.09);
+
+  // ── Refined Shadows ─────────────────────────────────────────────────
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md:   0 12px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg:   0 24px 64px rgba(0, 0, 0, 0.60);
+  --glow-sm:     0 8px 24px rgba(96, 165, 250, 0.16);
+  --glow-blue:   0 12px 30px rgba(96, 165, 250, 0.22);
+  --glow-cyan:   0 12px 30px rgba(96, 165, 250, 0.22);
+  --glow-purple: 0 12px 30px rgba(248, 250, 252, 0.12);
+}
+
+// ── Global Readability Refinements ────────────────────────────────────
+body {
+  font-size: 16px;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  background-color: var(--color-bg);
+  position: relative;
+  z-index: 0;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--page-bg-gradient);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  transform: translateZ(0);
+}
+
+p {
+  color: var(--color-text-muted);
+}
+
+// ── Restrained Editorial Animations ───────────────────────────────────
+@keyframes esgHeroRise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes esgPortraitFrame {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes esgPulseStatus {
+  0%, 100% {
+    box-shadow: 0 0 0 0 var(--color-success-soft);
+  }
+  50% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+}
+
+@keyframes esgAmbientDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

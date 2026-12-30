@@ -1,0 +1,31 @@
+# ESGAntall — Nguyễn Hoàng Gia Thức | Senior Frontend & Web/App Consultant
+
+> Official portfolio & project consultation site of **ESGAntall** (**Nguyễn Hoàng Gia Thức** / Nguyen Hoang Gia Thuc), a Senior Frontend Engineer with 5+ years of experience delivering high-traffic web applications, OTT streaming, and fullstack systems, based in Gò Vấp, Ho Chi Minh City, Vietnam.
+
+## Identity & Public Links
+- Name: Nguyễn Hoàng Gia Thức (Nguyen Hoang Gia Thuc)
+- Brand: ESGAntall (ESG Antall)
+- Role: Senior Frontend Engineer & Fullstack Web/App Consultant
+- Location: Gò Vấp, Ho Chi Minh City, Vietnam
+- Email: nguyenhoanggiathuc1999@gmail.com
+- LinkedIn: https://www.linkedin.com/in/giathuc/
+- GitHub: https://github.com/ESGAntall
+- Website: https://esgantall.github.io
+- CV Download (PDF): https://esgantall.github.io/cv/Nguyen-Hoang-Gia-Thuc-CV.pdf
+- Education: Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021)
+
+## Services & Automated Project Consultation
+- [Automated Project Consultant](https://esgantall.github.io/chat/): Plan Websites, Web/Mobile Apps, and Automation Tools (consultation & project roadmap only — no source code or file generation). Approved plans can be booked directly to nguyenhoanggiathuc1999@gmail.com.
+
+## Experience Summary
+- **DatVietVAC** (09/2024 – 12/2025) — Frontend Developer: VieON OTT Platform (DRM/Shaka Player/HLS.js, VAST/GPT Ads, Segment), Rap Việt 4 & Anh Trai / Em Xinh Say Hi Voting Platforms (reCAPTCHA v3, FingerprintJS, SSR/ISR).
+- **AEYES Streaming Vietnam** (09/2023 – 05/2024) — Software Engineer: Aeyes AI Livestream Platform, Polarista AI Landing Page, corporate marketing systems.
+- **NAMI FOUNDATION** (08/2022 – 08/2023) — Mobile & Frontend Developer: Nami Exchange App (React Native, trading charts), Nami Insurance (Next.js, Redux Thunk).
+- **LOFIVN** (08/2020 – 07/2022) — Software Engineer | Cofounder: LOFIWEB E-Commerce Platform, Realtime Dating App (React Native, WebRTC, Socket.IO).
+
+## Interactive Monorepo Demos
+- [UI Design System Showcase](https://esgantall.github.io/ui/)
+- [AI Knowledge Base & RAG Studio](https://esgantall.github.io/demos/ai-rag-studio/)
+- [AI Agent Workflow Visualizer](https://esgantall.github.io/demos/ai-agent-flow/)
+- [TaskFlow Realtime Kanban + AI Copilot](https://esgantall.github.io/demos/taskflow-realtime/)
+- [Pulse Analytics + AI Ask-Your-Data](https://esgantall.github.io/demos/pulse-analytics/)

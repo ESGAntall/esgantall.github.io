@@ -1,0 +1,29 @@
+{
+  "name": "@esgantall/ui",
+  "version": "1.0.0",
+  "private": true,
+  "sideEffects": ["*.scss", "*.css"],
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles": "./src/styles/index.scss",
+    "./styles/*": "./src/styles/*"
+  },
+  "scripts": {
+    "type-check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@esgantall/types": "workspace:*",
+    "@esgantall/i18n": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@esgantall/tsconfig": "workspace:*",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "sass": "^1.77.0",
+    "typescript": "^5.7.2"
+  }
+}

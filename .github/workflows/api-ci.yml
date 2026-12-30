@@ -1,0 +1,46 @@
+name: NestJS API CI
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - 'apps/api/**'
+      - 'packages/types/**'
+      - '.github/workflows/api-ci.yml'
+  pull_request:
+    paths:
+      - 'apps/api/**'
+      - 'packages/types/**'
+
+jobs:
+  verify-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.29.0
+          run_install: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build shared types
+        run: pnpm --filter @esgantall/types build
+
+      - name: Run API tests
+        run: pnpm --filter @esgantall/api test
+
+      - name: Build NestJS API
+        run: pnpm --filter @esgantall/api build

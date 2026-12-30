@@ -1,0 +1,90 @@
+@use '@esgantall/ui/styles/mixins' as m;
+
+.brandWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.brandTag {
+  font-family: var(--font-secondary);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--color-cyan);
+  background: var(--color-cyan-soft);
+  border: 1px solid var(--color-border-hover);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.searchBtn {
+  padding: 6px var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg-elevated);
+  color: var(--color-text-hint);
+  font-family: var(--font-secondary);
+  font-size: var(--text-xs);
+  cursor: pointer;
+  white-space: nowrap;
+
+  @include m.focus-ring;
+
+  &:hover {
+    border-color: var(--color-cyan);
+    color: var(--color-text);
+  }
+
+  @include m.mobile {
+    display: none;
+  }
+}
+
+.sidebarNav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.groupTitle {
+  font-family: var(--font-secondary);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-hint);
+  margin-bottom: var(--space-2);
+  padding-inline: var(--space-2);
+}
+
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: background var(--transition-fast), color var(--transition-fast);
+
+  @include m.focus-ring;
+
+  &:hover {
+    background: var(--color-bg-elevated);
+    color: var(--color-text);
+  }
+
+  &[data-active='true'] {
+    background: var(--color-cyan-soft);
+    color: var(--color-cyan);
+    font-weight: 600;
+  }
+}

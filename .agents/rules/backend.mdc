@@ -1,0 +1,24 @@
+---
+description: NestJS Backend, MongoDB Atlas, and Google Gemini AI rules
+globs: apps/api/**
+alwaysApply: false
+---
+
+# Backend Rules (`apps/api`)
+
+## Architecture
+- Framework: NestJS + TypeScript strict + `@esgantall/types`
+- Database: MongoDB Atlas via `@nestjs/mongoose` (with graceful in-memory fallback when `MONGODB_URI` is unset locally)
+- Realtime: Socket.IO (`BoardsGateway`)
+- Docs: Swagger UI at `/docs`
+- Validation: global `ValidationPipe({ whitelist: true, transform: true })`
+
+## Google Gemini AI (`src/modules/ai-core/`)
+- Support `gemini` (via `GEMINI_API_KEY` & `GEMINI_MODEL`, default `gemini-2.0-flash`) and `mock` Demo Fallback
+- Auto-fallback to `mock` Demo Mode when `GEMINI_API_KEY` is missing so demos always work
+- Never hardcode API keys; validate env vars via `@nestjs/config`
+
+## Security
+- Always enable `helmet()`, explicit CORS origins whitelist, and `@nestjs/throttler`
+- For AI-to-Query (`AnalyticsModule`), enforce strict allowlisted JSON schema validation — never execute `$where` or raw JS
+- Apply MongoDB TTL indexes on temporary demo/session collections to protect Atlas M0 storage

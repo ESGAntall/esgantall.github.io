@@ -1,0 +1,22 @@
+.spinner {
+  display: inline-block;
+  border-radius: var(--radius-full);
+  border: 2.5px solid var(--color-border-strong);
+  border-top-color: var(--color-cyan);
+  animation: esgSpin 0.75s linear infinite;
+
+  &[data-size='sm'] {
+    width: 16px;
+    height: 16px;
+  }
+
+  &[data-size='md'] {
+    width: 24px;
+    height: 24px;
+  }
+
+  &[data-size='lg'] {
+    width: 36px;
+    height: 36px;
+  }
+}

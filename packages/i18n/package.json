@@ -1,0 +1,23 @@
+{
+  "name": "@esgantall/i18n",
+  "version": "1.0.0",
+  "private": true,
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "type-check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@esgantall/types": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^18"
+  },
+  "devDependencies": {
+    "@esgantall/tsconfig": "workspace:*",
+    "@types/react": "^18",
+    "typescript": "^5.7.2"
+  }
+}
