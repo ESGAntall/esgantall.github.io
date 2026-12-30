@@ -10,12 +10,12 @@
 - Email: nguyenhoanggiathuc1999@gmail.com
 - LinkedIn: https://www.linkedin.com/in/giathuc/
 - GitHub: https://github.com/ESGAntall
-- Website: https://esgantall.github.io
-- CV Download (PDF): https://esgantall.github.io/cv/Nguyen-Hoang-Gia-Thuc-CV.pdf
+- Website: https://esgantall.vercel.app
+- CV Download (PDF): https://esgantall.vercel.app/cv/Nguyen-Hoang-Gia-Thuc-CV.pdf
 - Education: Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021)
 
 ## Services & Automated Project Consultation
-- [Automated Project Consultant](https://esgantall.github.io/chat/): Plan Websites, Web/Mobile Apps, and Automation Tools (consultation & project roadmap only — no source code or file generation). Approved plans can be booked directly to nguyenhoanggiathuc1999@gmail.com.
+- [Automated Project Consultant](https://esgantall.vercel.app/chat/): Plan Websites, Web/Mobile Apps, and Automation Tools (consultation & project roadmap only — no source code or file generation). Approved plans can be booked directly to nguyenhoanggiathuc1999@gmail.com.
 
 ## Experience Summary
 - **DatVietVAC** (09/2024 – 12/2025) — Frontend Developer: VieON OTT Platform (DRM/Shaka Player/HLS.js, VAST/GPT Ads, Segment), Rap Việt 4 & Anh Trai / Em Xinh Say Hi Voting Platforms (reCAPTCHA v3, FingerprintJS, SSR/ISR).
@@ -24,8 +24,8 @@
 - **LOFIVN** (08/2020 – 07/2022) — Software Engineer | Cofounder: LOFIWEB E-Commerce Platform, Realtime Dating App (React Native, WebRTC, Socket.IO).
 
 ## Interactive Monorepo Demos
-- [UI Design System Showcase](https://esgantall.github.io/ui/)
-- [AI Knowledge Base & RAG Studio](https://esgantall.github.io/demos/ai-rag-studio/)
-- [AI Agent Workflow Visualizer](https://esgantall.github.io/demos/ai-agent-flow/)
-- [TaskFlow Realtime Kanban + AI Copilot](https://esgantall.github.io/demos/taskflow-realtime/)
-- [Pulse Analytics + AI Ask-Your-Data](https://esgantall.github.io/demos/pulse-analytics/)
+- [UI Design System Showcase](https://esgantall.vercel.app/ui/)
+- [AI Knowledge Base & RAG Studio](https://esgantall.vercel.app/demos/ai-rag-studio/)
+- [AI Agent Workflow Visualizer](https://esgantall.vercel.app/demos/ai-agent-flow/)
+- [TaskFlow Realtime Kanban + AI Copilot](https://esgantall.vercel.app/demos/taskflow-realtime/)
+- [Pulse Analytics + AI Ask-Your-Data](https://esgantall.vercel.app/demos/pulse-analytics/)

@@ -12,7 +12,7 @@ services:
       - key: PORT
         value: 4000
       - key: CORS_ORIGINS
-        value: https://esgantall.github.io
+        value: https://esgantall.vercel.app,https://esgantall.github.io
       - key: AI_PROVIDER
         value: gemini
       - key: GEMINI_MODEL

@@ -8,6 +8,7 @@ out/
 dist/
 dist-pages/
 .turbo/
+.vercel
 *.tsbuildinfo
 
 # Environment

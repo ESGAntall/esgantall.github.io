@@ -25,7 +25,7 @@ export interface FaqItemWithLinks {
 }
 
 export const SITE_CONFIG = {
-  url: 'https://esgantall.github.io',
+  url: 'https://esgantall.vercel.app',
   name: 'ESGAntall',
   alternateNames: [
     'ESG Antall',

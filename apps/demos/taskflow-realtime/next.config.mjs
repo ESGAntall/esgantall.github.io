@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === 'production';
+const isStaticExport = isProd && process.env.VERCEL !== '1';
 
 const nextConfig = {
-  ...(isProd ? { output: 'export' } : {}),
+  ...(isStaticExport ? { output: 'export' } : {}),
   basePath: '/demos/taskflow-realtime',
   trailingSlash: true,
   images: { unoptimized: true },
@@ -14,7 +15,7 @@ const nextConfig = {
     maxInactiveAge: 60 * 1000,
     pagesBufferLength: 3,
   },
-  ...(!isProd
+  ...(!isStaticExport
     ? {
         async redirects() {
           return [

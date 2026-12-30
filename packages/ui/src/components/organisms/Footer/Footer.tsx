@@ -7,7 +7,7 @@ export default function Footer({
   description,
   columns,
   copyright,
-  metaRight = 'esgantall.github.io',
+  metaRight = 'esgantall.vercel.app',
   brandSlot,
 }: FooterProps) {
   return (

@@ -1,8 +1,20 @@
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === 'production';
+const isVercel = process.env.VERCEL === '1';
+const isStaticExport = isProd && !isVercel;
+
+const cleanOrigin = (value) => (value ? value.trim().replace(/\/+$/, '') : '');
+
+const VERCEL_SUB_APP_ORIGINS = [
+  ['/ui', cleanOrigin(process.env.UI_SHOWCASE_URL)],
+  ['/demos/ai-rag-studio', cleanOrigin(process.env.DEMO_RAG_URL)],
+  ['/demos/ai-agent-flow', cleanOrigin(process.env.DEMO_AGENT_URL)],
+  ['/demos/taskflow-realtime', cleanOrigin(process.env.DEMO_TASKFLOW_URL)],
+  ['/demos/pulse-analytics', cleanOrigin(process.env.DEMO_ANALYTICS_URL)],
+].filter(([, origin]) => Boolean(origin));
 
 const nextConfig = {
-  ...(isProd ? { output: 'export' } : {}),
+  ...(isStaticExport ? { output: 'export' } : {}),
   trailingSlash: true,
   images: { unoptimized: true },
   transpilePackages: ['@esgantall/ui', '@esgantall/i18n', '@esgantall/types'],
@@ -21,6 +33,29 @@ const nextConfig = {
             { source: '/ui/:path*', destination: 'http://127.0.0.1:3099/ui/:path*' },
             { source: '/demos/:path*', destination: 'http://127.0.0.1:3099/demos/:path*' },
             { source: '/api/:path*', destination: 'http://127.0.0.1:4000/api/:path*' },
+          ];
+        },
+      }
+    : {}),
+  ...(isVercel
+    ? {
+        async rewrites() {
+          return VERCEL_SUB_APP_ORIGINS.flatMap(([prefix, origin]) => [
+            { source: prefix, destination: `${origin}${prefix}/` },
+            { source: `${prefix}/`, destination: `${origin}${prefix}/` },
+            { source: `${prefix}/:path*`, destination: `${origin}${prefix}/:path*` },
+          ]);
+        },
+        async headers() {
+          return [
+            {
+              source: '/(.*)',
+              headers: [
+                { key: 'X-Content-Type-Options', value: 'nosniff' },
+                { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+                { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+              ],
+            },
           ];
         },
       }
