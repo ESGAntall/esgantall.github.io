@@ -4,6 +4,7 @@ import { LanguageSwitcher, NavBar, ThemeToggle } from '@esgantall/ui';
 import { useI18n } from '@esgantall/i18n';
 import { SITE_CONFIG } from '@/lib/seo';
 import { portfolioCopy } from '@/lib/i18n';
+import { getAppUrl } from '@/lib/appUrls';
 import styles from './PortfolioNav.module.scss';
 import type { PortfolioNavProps } from './PortfolioNav.types';
 
@@ -19,7 +20,7 @@ export default function PortfolioNav({ active = 'home' }: PortfolioNavProps) {
         { label: common.nav.about, href: '/#about' },
         { label: pick(portfolioCopy.nav.experience), href: '/#experience' },
         { label: common.nav.projects, href: '/#projects' },
-        { label: common.nav.uiSystem, href: '/ui/' },
+        { label: common.nav.uiSystem, href: getAppUrl('ui') },
         { label: common.nav.faq, href: '/#faq' },
       ]}
       rightSlot={

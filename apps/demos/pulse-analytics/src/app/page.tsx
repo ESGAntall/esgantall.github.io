@@ -12,10 +12,25 @@ import {
   LanguageSwitcher,
   NavBar,
   ThemeToggle,
+  resolveAppUrl,
   useToast,
+  type AppKey,
 } from '@esgantall/ui';
 import { useI18n } from '@esgantall/i18n';
 import type { AnalyticsEventRow, AnalyticsSeriesPoint, SafeAnalyticsFilter } from '@esgantall/types';
+
+const appUrl = (key: AppKey) =>
+  resolveAppUrl(key, {
+    useVercelUrls: process.env.NEXT_PUBLIC_USE_VERCEL_URLS === '1',
+    origins: {
+      root: process.env.NEXT_PUBLIC_ROOT_APP_URL,
+      ui: process.env.NEXT_PUBLIC_UI_SHOWCASE_URL,
+      rag: process.env.NEXT_PUBLIC_DEMO_RAG_URL,
+      agent: process.env.NEXT_PUBLIC_DEMO_AGENT_URL,
+      taskflow: process.env.NEXT_PUBLIC_DEMO_TASKFLOW_URL,
+      analytics: process.env.NEXT_PUBLIC_DEMO_ANALYTICS_URL,
+    },
+  });
 
 function makeSeedEvents(): AnalyticsEventRow[] {
   const services = ['RAG Query SSE', 'Agent Flow', 'Kanban WS', 'Portfolio API', 'AI Chat'];
@@ -148,14 +163,14 @@ export default function PulseAnalyticsPage() {
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', background: 'var(--color-bg)' }}>
       <NavBar
-        brandHref="/"
+        brandHref={appUrl('root')}
         links={[
-          { label: common.nav.backToPortfolio, href: '/' },
-          { label: common.nav.uiSystem, href: '/ui/' },
-          { label: 'RAG Studio', href: '/demos/ai-rag-studio/' },
-          { label: 'Agent Flow', href: '/demos/ai-agent-flow/' },
-          { label: 'TaskFlow', href: '/demos/taskflow-realtime/' },
-          { label: 'Analytics', href: '/demos/pulse-analytics/', active: true },
+          { label: common.nav.backToPortfolio, href: appUrl('root') },
+          { label: common.nav.uiSystem, href: appUrl('ui') },
+          { label: 'RAG Studio', href: appUrl('rag') },
+          { label: 'Agent Flow', href: appUrl('agent') },
+          { label: 'TaskFlow', href: appUrl('taskflow') },
+          { label: 'Analytics', href: appUrl('analytics'), active: true },
         ]}
         rightSlot={
           <>

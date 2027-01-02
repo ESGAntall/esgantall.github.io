@@ -1,5 +1,6 @@
 import { EDUCATION_ITEM, FAQ_ITEMS, SERVICES_ITEMS, SITE_CONFIG, SKILL_GROUPS } from '@/lib/seo';
 import { PORTFOLIO_PROJECTS } from '@/lib/projects';
+import { isExternalUrl } from '@/lib/appUrls';
 
 const WEBSITE_ID = `${SITE_CONFIG.url}/#website`;
 const PERSON_ID = `${SITE_CONFIG.url}/#person`;
@@ -102,7 +103,9 @@ export function getHomeJsonLd(): Record<string, unknown> {
             description: project.summary.vi,
             ...(project.demoUrl
               ? {
-                  url: `${SITE_CONFIG.url}${project.demoUrl}`,
+                  url: isExternalUrl(project.demoUrl)
+                    ? project.demoUrl
+                    : `${SITE_CONFIG.url}${project.demoUrl}`,
                   applicationCategory: 'DeveloperApplication',
                 }
               : {}),

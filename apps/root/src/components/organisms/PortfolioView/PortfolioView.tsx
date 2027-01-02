@@ -23,6 +23,7 @@ import {
   SITE_CONFIG,
   SKILL_GROUPS,
 } from '@/lib/seo';
+import { getAppUrl, isExternalUrl } from '@/lib/appUrls';
 import { PORTFOLIO_PROJECTS } from '@/lib/projects';
 import { portfolioCopy } from '@/lib/i18n';
 import { sendBookingEmail } from '@/lib/consultant';
@@ -389,8 +390,13 @@ export default function PortfolioView({ id = 'portfolio' }: PortfolioViewProps) 
 
                     {hasDemo && project.demoUrl && (
                       <div className={styles.projectActions}>
-                        <a href={project.demoUrl} className={styles.demoLink}>
-                          {common.actions.liveDemo} →
+                        <a
+                          href={project.demoUrl}
+                          target={isExternalUrl(project.demoUrl) ? '_blank' : undefined}
+                          rel={isExternalUrl(project.demoUrl) ? 'noopener noreferrer' : undefined}
+                          className={styles.demoLink}
+                        >
+                          {common.actions.liveDemo} {isExternalUrl(project.demoUrl) ? '↗' : '→'}
                         </a>
                         {project.repoUrl && (
                           <a
@@ -602,11 +608,11 @@ export default function PortfolioView({ id = 'portfolio' }: PortfolioViewProps) 
             links: [
               { label: locale === 'en' ? 'Automated Consultant' : 'Tư vấn Tự động', href: '/chat/' },
               { label: locale === 'en' ? 'Download CV (PDF)' : 'Tải CV (PDF)', href: SITE_CONFIG.cvUrl },
-              { label: 'UI Design System', href: '/ui/' },
-              { label: 'AI RAG Studio', href: '/demos/ai-rag-studio/' },
-              { label: 'AI Agent Flow', href: '/demos/ai-agent-flow/' },
-              { label: 'TaskFlow Kanban', href: '/demos/taskflow-realtime/' },
-              { label: 'Pulse Analytics', href: '/demos/pulse-analytics/' },
+              { label: 'UI Design System', href: getAppUrl('ui'), external: isExternalUrl(getAppUrl('ui')) },
+              { label: 'AI RAG Studio', href: getAppUrl('rag'), external: isExternalUrl(getAppUrl('rag')) },
+              { label: 'AI Agent Flow', href: getAppUrl('agent'), external: isExternalUrl(getAppUrl('agent')) },
+              { label: 'TaskFlow Kanban', href: getAppUrl('taskflow'), external: isExternalUrl(getAppUrl('taskflow')) },
+              { label: 'Pulse Analytics', href: getAppUrl('analytics'), external: isExternalUrl(getAppUrl('analytics')) },
             ],
           },
           {

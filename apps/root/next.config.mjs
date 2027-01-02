@@ -17,7 +17,7 @@ const VERCEL_SUB_APP_ORIGINS = [
   ],
   [
     '/demos/taskflow-realtime',
-    cleanOrigin(process.env.DEMO_TASKFLOW_URL || 'https://esgantall-taskflow-realtime.vercel.app'),
+    cleanOrigin(process.env.DEMO_TASKFLOW_URL || 'https://esgantall-taskflow.vercel.app'),
   ],
   [
     '/demos/pulse-analytics',
@@ -29,6 +29,15 @@ const nextConfig = {
   ...(isStaticExport ? { output: 'export' } : {}),
   trailingSlash: true,
   images: { unoptimized: true },
+  env: {
+    NEXT_PUBLIC_USE_VERCEL_URLS: isVercel ? '1' : '',
+    NEXT_PUBLIC_ROOT_APP_URL: cleanOrigin(process.env.ROOT_APP_URL),
+    NEXT_PUBLIC_UI_SHOWCASE_URL: cleanOrigin(process.env.UI_SHOWCASE_URL),
+    NEXT_PUBLIC_DEMO_RAG_URL: cleanOrigin(process.env.DEMO_RAG_URL),
+    NEXT_PUBLIC_DEMO_AGENT_URL: cleanOrigin(process.env.DEMO_AGENT_URL),
+    NEXT_PUBLIC_DEMO_TASKFLOW_URL: cleanOrigin(process.env.DEMO_TASKFLOW_URL),
+    NEXT_PUBLIC_DEMO_ANALYTICS_URL: cleanOrigin(process.env.DEMO_ANALYTICS_URL),
+  },
   transpilePackages: ['@esgantall/ui', '@esgantall/i18n', '@esgantall/types'],
   experimental: {
     optimizePackageImports: ['@esgantall/ui', '@esgantall/i18n'],

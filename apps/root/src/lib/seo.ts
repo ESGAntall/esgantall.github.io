@@ -1,4 +1,5 @@
 import type { EducationItem, ExperienceItem, LocalizedText } from '@esgantall/types';
+import { getAppUrl, isExternalUrl } from '@/lib/appUrls';
 
 export interface ServiceOffering {
   id: string;
@@ -420,8 +421,8 @@ export const FAQ_ITEMS: FaqItemWithLinks[] = [
       vi: 'Các dự án trong CV là hệ thống vận hành thực tế của doanh nghiệp/khách hàng nên chỉ hiển thị thông tin tổng hợp, vai trò, điểm nhấn và tech skills. Các bản demo tương tác công khai được đặt riêng trong hệ sinh thái monorepo.',
     },
     links: [
-      { label: { en: 'Open UI System', vi: 'Mở UI System' }, href: '/ui/' },
-      { label: { en: 'Explore RAG Studio Demo', vi: 'Xem Demo RAG Studio' }, href: '/demos/ai-rag-studio/' },
+      { label: { en: 'Open UI System', vi: 'Mở UI System' }, href: getAppUrl('ui'), external: isExternalUrl(getAppUrl('ui')) },
+      { label: { en: 'Explore RAG Studio Demo', vi: 'Xem Demo RAG Studio' }, href: getAppUrl('rag'), external: isExternalUrl(getAppUrl('rag')) },
     ],
   },
   {

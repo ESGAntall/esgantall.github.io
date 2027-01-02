@@ -9,6 +9,7 @@ import {
   Logo,
   NavBar,
   ThemeToggle,
+  resolveAppUrl,
   type CommandItem,
 } from '@esgantall/ui';
 import { useI18n } from '@esgantall/i18n';
@@ -18,6 +19,11 @@ import styles from './DocsLayout.module.scss';
 import type { DocsLayoutProps } from './DocsLayout.types';
 
 const CATEGORIES: ComponentCategory[] = ['atoms', 'molecules', 'organisms'];
+
+const PORTFOLIO_URL = resolveAppUrl('root', {
+  useVercelUrls: process.env.NEXT_PUBLIC_USE_VERCEL_URLS === '1',
+  origins: { root: process.env.NEXT_PUBLIC_ROOT_APP_URL },
+});
 
 export default function DocsLayout({ children, activeSlug }: DocsLayoutProps) {
   const { pick, common } = useI18n();
@@ -39,7 +45,7 @@ export default function DocsLayout({ children, activeSlug }: DocsLayoutProps) {
       { id: 'overview', label: pick(showcaseCopy.nav.overview), category: 'Docs', href: '/ui/' },
       { id: 'foundations', label: pick(showcaseCopy.nav.foundations), category: 'Docs', href: '/ui/foundations/' },
       { id: 'patterns', label: pick(showcaseCopy.nav.patterns), category: 'Docs', href: '/ui/patterns/' },
-      { id: 'portfolio', label: common.nav.backToPortfolio, category: 'Cross-App', href: '/' },
+      { id: 'portfolio', label: common.nav.backToPortfolio, category: 'Cross-App', href: PORTFOLIO_URL },
     ];
     return [
       ...base,
@@ -65,7 +71,7 @@ export default function DocsLayout({ children, activeSlug }: DocsLayoutProps) {
         { label: pick(showcaseCopy.nav.overview), href: '/ui/', active: activeSlug === 'overview' },
         { label: pick(showcaseCopy.nav.foundations), href: '/ui/foundations/', active: activeSlug === 'foundations' },
         { label: pick(showcaseCopy.nav.patterns), href: '/ui/patterns/', active: activeSlug === 'patterns' },
-        { label: common.nav.portfolio, href: '/' },
+        { label: common.nav.portfolio, href: PORTFOLIO_URL },
       ]}
       rightSlot={
         <>

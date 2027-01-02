@@ -1,6 +1,14 @@
 // Theme & Utilities
 export { cn } from './lib/cn';
 export {
+  APP_PATHS,
+  DEFAULT_APP_ORIGINS,
+  isExternalUrl,
+  resolveAppUrl,
+  type AppKey,
+  type AppUrlOptions,
+} from './lib/appUrls';
+export {
   ThemeProvider,
   ThemeScript,
   useTheme,

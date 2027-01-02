@@ -1,4 +1,5 @@
 import type { PortfolioProject } from '@esgantall/types';
+import { getAppUrl } from '@/lib/appUrls';
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   // ── Live Monorepo Ecosystem Demos (6 — WITH demoUrl) ─────────
@@ -33,7 +34,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: 'live',
     techSkills: ['React 18', 'TypeScript', 'SCSS Modules', 'Atomic Design', 'CSS Tokens', 'WCAG AA'],
     programmingLanguages: ['TypeScript', 'SCSS'],
-    demoUrl: '/ui/',
+    demoUrl: getAppUrl('ui'),
     repoUrl: 'https://github.com/ESGAntall/esgantall.github.io',
     isCrossAppDemo: true,
     featured: true,
@@ -69,7 +70,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: 'live',
     techSkills: ['Next.js 14', 'NestJS', 'MongoDB Atlas', 'RAG', 'SSE Streaming', 'Google Gemini'],
     programmingLanguages: ['TypeScript'],
-    demoUrl: '/demos/ai-rag-studio/',
+    demoUrl: getAppUrl('rag'),
     repoUrl: 'https://github.com/ESGAntall/esgantall.github.io',
     isCrossAppDemo: true,
     featured: true,
@@ -105,7 +106,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: 'live',
     techSkills: ['Next.js 14', 'NestJS', 'Agentic AI', 'Structured Output', 'SSE', 'MongoDB'],
     programmingLanguages: ['TypeScript'],
-    demoUrl: '/demos/ai-agent-flow/',
+    demoUrl: getAppUrl('agent'),
     repoUrl: 'https://github.com/ESGAntall/esgantall.github.io',
     isCrossAppDemo: true,
     featured: true,
@@ -141,7 +142,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: 'live',
     techSkills: ['Next.js 14', 'NestJS', 'Socket.IO', 'JWT Auth', 'Drag & Drop', 'AI Copilot'],
     programmingLanguages: ['TypeScript'],
-    demoUrl: '/demos/taskflow-realtime/',
+    demoUrl: getAppUrl('taskflow'),
     repoUrl: 'https://github.com/ESGAntall/esgantall.github.io',
     isCrossAppDemo: true,
     featured: true,
@@ -177,7 +178,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: 'live',
     techSkills: ['Next.js 14', 'NestJS', 'MongoDB Aggregation', 'DataTable', 'NL-to-Query', 'CSV Export'],
     programmingLanguages: ['TypeScript'],
-    demoUrl: '/demos/pulse-analytics/',
+    demoUrl: getAppUrl('analytics'),
     repoUrl: 'https://github.com/ESGAntall/esgantall.github.io',
     isCrossAppDemo: true,
     featured: true,
