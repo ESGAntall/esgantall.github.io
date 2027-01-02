@@ -15,7 +15,7 @@ import type { ProjectCategory } from '@esgantall/types';
 import Reveal from '@/components/atoms/Reveal';
 import {
   ABOUT_HIGHLIGHTS,
-  EDUCATION_ITEM,
+  EDUCATION_ITEMS,
   EXPERIENCE_ITEMS,
   FAQ_ITEMS,
   HERO_METRICS,
@@ -265,14 +265,18 @@ export default function PortfolioView({ id = 'portfolio' }: PortfolioViewProps) 
 
           <Reveal delay={120}>
             <div className={styles.educationBanner}>
-              <div className={styles.educationText}>
-                <p className={styles.cardIndex}>
-                  {pick(portfolioCopy.experience.educationLabel)} · {EDUCATION_ITEM.period}
-                </p>
-                <h3 className={styles.cardTitle}>
-                  {pick(EDUCATION_ITEM.school)} — {pick(EDUCATION_ITEM.degree)}
-                </h3>
-                <p className={styles.cardDesc}>{pick(EDUCATION_ITEM.highlights)}</p>
+              <div className={styles.educationList}>
+                {EDUCATION_ITEMS.map((edu) => (
+                  <div key={`${edu.school.en}-${edu.period}`} className={styles.educationText}>
+                    <p className={styles.cardIndex}>
+                      {pick(portfolioCopy.experience.educationLabel)} · {edu.period}
+                    </p>
+                    <h3 className={styles.cardTitle}>
+                      {pick(edu.school)} — {pick(edu.degree)}
+                    </h3>
+                    <p className={styles.cardDesc}>{pick(edu.highlights)}</p>
+                  </div>
+                ))}
               </div>
               <a
                 href={SITE_CONFIG.cvUrl}
@@ -394,6 +398,7 @@ export default function PortfolioView({ id = 'portfolio' }: PortfolioViewProps) 
                           href={project.demoUrl}
                           target={isExternalUrl(project.demoUrl) ? '_blank' : undefined}
                           rel={isExternalUrl(project.demoUrl) ? 'noopener noreferrer' : undefined}
+                          aria-label={`${common.actions.liveDemo}: ${pick(project.title)}`}
                           className={styles.demoLink}
                         >
                           {common.actions.liveDemo} {isExternalUrl(project.demoUrl) ? '↗' : '→'}
@@ -403,6 +408,7 @@ export default function PortfolioView({ id = 'portfolio' }: PortfolioViewProps) 
                             href={project.repoUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            aria-label={`${common.actions.viewSource}: ${pick(project.title)}`}
                             className={styles.secondaryTextLink}
                           >
                             {common.actions.viewSource} ↗

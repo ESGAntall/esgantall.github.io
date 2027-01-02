@@ -32,7 +32,7 @@ export class RagService {
       language: 'en',
       tags: ['cv', 'experience', 'vieon'],
       content:
-        'Nguyễn Hoàng Gia Thức (ESGAntall) is a Software Developer / Senior Frontend Engineer with 5+ years of experience (Gò Vấp, HCMC). Education: Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021). Experience: DatVietVAC (09/2024–12/2025, VieON OTT with DRM/Shaka Player/HLS.js/VAST/Segment, Rap Việt 4 & Anh Trai Say Hi voting platforms with reCAPTCHA v3 & FingerprintJS), AEYES Streaming Vietnam (09/2023–05/2024, Aeyes AI Livestream & Polarista AI), NAMI Foundation (08/2022–08/2023, Nami Exchange & Nami Insurance), LOFIVN (08/2020–07/2022, Cofounder, LOFIWEB E-Commerce & WebRTC/Socket.IO Dating App).',
+        'Nguyễn Hoàng Gia Thức (ESGAntall) is a Software Developer / Senior Frontend Engineer with 5+ years of experience (Gò Vấp, HCMC). Education: Web Programming (Backend), FPL (FPT Polytechnic) (09/2026–09/2028, expected graduation); Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021). Experience: DatVietVAC (09/2024–12/2025, VieON OTT with DRM/Shaka Player/HLS.js/VAST/Segment, Rap Việt 4 & Anh Trai Say Hi voting platforms with reCAPTCHA v3 & FingerprintJS), AEYES Streaming Vietnam (09/2023–05/2024, Aeyes AI Livestream & Polarista AI), NAMI Foundation (08/2022–08/2023, Nami Exchange & Nami Insurance), LOFIVN (08/2020–07/2022, Cofounder, LOFIWEB E-Commerce & WebRTC/Socket.IO Dating App).',
     });
     this.ingestInternal({
       id: 'seed-backend',

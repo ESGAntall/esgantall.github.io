@@ -53,10 +53,10 @@ export const SITE_CONFIG = {
   },
   dateCreated: '2026-05-23',
   dateModified: '2026-12-30',
-  defaultTitle: 'Nguyễn Hoàng Gia Thức (ESGAntall) — Senior Frontend & Web/App Consultant',
+  defaultTitle: 'Nguyễn Hoàng Gia Thức - Frontend Developer | ESGAntall',
   titleTemplate: '%s | ESGAntall',
   defaultDescription:
-    'Portfolio & tư vấn dự án Web, App, Tool của Nguyễn Hoàng Gia Thức (ESGAntall) — 5+ năm kinh nghiệm React, Next.js, TypeScript, OTT Streaming (VieON), Fullstack NestJS & MongoDB Atlas tại TP.HCM.',
+    'Portfolio Nguyễn Hoàng Gia Thức (ESGAntall) - Senior Frontend Developer 5+ năm React, Next.js, TypeScript, NestJS. Tư vấn Web, App & Tool tại TP.HCM.',
   chatTitle: 'Tư vấn Dự án Web, App & Tool Tự động',
   chatDescription:
     'Hệ thống tư vấn kế hoạch xây dựng Website, Web/Mobile App và Tool tự động hóa của ESGAntall (Nguyễn Hoàng Gia Thức) — lập lộ trình rõ ràng và đặt lịch trực tiếp.',
@@ -364,21 +364,38 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   },
 ];
 
-export const EDUCATION_ITEM: EducationItem = {
-  school: {
-    en: 'Ho Chi Minh City Open University',
-    vi: 'Trường Đại học Mở TP. Hồ Chí Minh',
+export const EDUCATION_ITEMS: EducationItem[] = [
+  {
+    school: {
+      en: 'FPL (FPT Polytechnic)',
+      vi: 'FPL (FPT Polytechnic)',
+    },
+    degree: {
+      en: 'Web Programming (Backend)',
+      vi: 'Lập trình Web (mảng Backend)',
+    },
+    period: '09/2026 – 09/2028',
+    highlights: {
+      en: 'Studying Web Programming with a Backend focus (expected graduation: 09/2028).',
+      vi: 'Đang theo học ngành Lập trình Web, mảng Backend (dự kiến tốt nghiệp: 09/2028).',
+    },
   },
-  degree: {
-    en: 'Bachelor of Computer Science',
-    vi: 'Cử nhân Khoa học Máy tính (Computer Science)',
+  {
+    school: {
+      en: 'Ho Chi Minh City Open University',
+      vi: 'Trường Đại học Mở TP. Hồ Chí Minh',
+    },
+    degree: {
+      en: 'Bachelor of Computer Science',
+      vi: 'Cử nhân Khoa học Máy tính (Computer Science)',
+    },
+    period: '2017 – 2021',
+    highlights: {
+      en: 'Core foundations in Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Software Engineering, Web & Mobile Development.',
+      vi: 'Nền tảng vững về Cấu trúc dữ liệu & Giải thuật, OOP, Hệ quản trị CSDL, Hệ điều hành, Mạng máy tính, Công nghệ phần mềm, Phát triển Web & Mobile.',
+    },
   },
-  period: '2017 – 2021',
-  highlights: {
-    en: 'Core foundations in Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Software Engineering, Web & Mobile Development.',
-    vi: 'Nền tảng vững về Cấu trúc dữ liệu & Giải thuật, OOP, Hệ quản trị CSDL, Hệ điều hành, Mạng máy tính, Công nghệ phần mềm, Phát triển Web & Mobile.',
-  },
-};
+];
 
 export const FAQ_ITEMS: FaqItemWithLinks[] = [
   {

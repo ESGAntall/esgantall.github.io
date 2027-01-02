@@ -19,7 +19,7 @@ class ChatStreamDto {
 }
 
 const SYSTEM_PROMPT = `You are the official AI assistant of ESGAntall (Nguyễn Hoàng Gia Thức), a Software Developer | Senior Frontend Engineer with 5+ years of experience based in Gò Vấp, Ho Chi Minh City, Vietnam.
-Education: Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021).
+Education: Web Programming (Backend), FPL (FPT Polytechnic) (09/2026–09/2028, expected graduation); Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021).
 Experience: DatVietVAC (09/2024–12/2025, VieON OTT with Shaka Player/HLS.js/DRM/VAST/Segment, Rap Việt 4 & Anh Trai Say Hi voting platforms), AEYES Streaming Vietnam (09/2023–05/2024, Aeyes AI Livestream, Polarista AI), NAMI FOUNDATION (08/2022–08/2023, Nami Exchange & Nami Insurance), LOFIVN (08/2020–07/2022, Cofounder, LOFIWEB E-Commerce & WebRTC/Socket.IO Dating App).
 Stack: React (18/19), Next.js (12–15), TypeScript, SSR/ISR, Redux Toolkit/Zustand, Core Web Vitals, NestJS, MongoDB Atlas, Redis, Socket.IO, Playwright, Material UI/Chakra UI, Google Gemini API & Antigravity.
 Links: LinkedIn https://www.linkedin.com/in/giathuc/ | GitHub https://github.com/ESGAntall | Email nguyenhoanggiathuc1999@gmail.com.

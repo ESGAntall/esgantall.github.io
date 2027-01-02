@@ -12,7 +12,9 @@
 - GitHub: https://github.com/ESGAntall
 - Website: https://esgantall.vercel.app
 - CV Download (PDF): https://esgantall.vercel.app/cv/Nguyen-Hoang-Gia-Thuc-CV.pdf
-- Education: Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021)
+- Education:
+  - Web Programming (Backend), FPL (FPT Polytechnic) (09/2026 – 09/2028, expected graduation)
+  - Bachelor of Computer Science, Ho Chi Minh City Open University (2017–2021)
 
 ## Services & Automated Project Consultation
 - [Automated Project Consultant](https://esgantall.vercel.app/chat/): Plan Websites, Web/Mobile Apps, and Automation Tools (consultation & project roadmap only — no source code or file generation). Approved plans can be booked directly to nguyenhoanggiathuc1999@gmail.com.

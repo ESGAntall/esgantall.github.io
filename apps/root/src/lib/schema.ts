@@ -1,4 +1,4 @@
-import { EDUCATION_ITEM, FAQ_ITEMS, SERVICES_ITEMS, SITE_CONFIG, SKILL_GROUPS } from '@/lib/seo';
+import { EDUCATION_ITEMS, FAQ_ITEMS, SERVICES_ITEMS, SITE_CONFIG, SKILL_GROUPS } from '@/lib/seo';
 import { PORTFOLIO_PROJECTS } from '@/lib/projects';
 import { isExternalUrl } from '@/lib/appUrls';
 
@@ -48,11 +48,16 @@ export function getHomeJsonLd(): Record<string, unknown> {
           addressLocality: SITE_CONFIG.location.city,
           addressCountry: SITE_CONFIG.location.countryCode,
         },
-        alumniOf: {
+        alumniOf: EDUCATION_ITEMS.filter((edu) => edu.period === '2017 – 2021').map((edu) => ({
           '@type': 'CollegeOrUniversity',
-          name: EDUCATION_ITEM.school.en,
-          alternateName: EDUCATION_ITEM.school.vi,
-        },
+          name: edu.school.en,
+          alternateName: edu.school.vi,
+        })),
+        affiliation: EDUCATION_ITEMS.filter((edu) => edu.period !== '2017 – 2021').map((edu) => ({
+          '@type': 'EducationalOrganization',
+          name: edu.school.en,
+          alternateName: edu.school.vi,
+        })),
         knowsLanguage: ['vi', 'en'],
         knowsAbout: Array.from(new Set(SKILL_GROUPS.flatMap((g) => g.skills))),
         sameAs: [SITE_CONFIG.githubUrl, SITE_CONFIG.linkedinUrl, SITE_CONFIG.url],

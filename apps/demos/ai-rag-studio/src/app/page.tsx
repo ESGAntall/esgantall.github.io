@@ -43,7 +43,7 @@ const SEED_DOCS: RagDocument[] = [
     chunkCount: 4,
     status: 'indexed',
     tags: ['cv', 'frontend', 'vieon'],
-    preview: '5+ years Senior Frontend Engineer: DatVietVAC (VieON OTT, Rap Việt 4), AEYES, NAMI Foundation, LOFIVN (Cofounder), HCMC Open University.',
+    preview: '5+ years Senior Frontend Engineer: DatVietVAC (VieON OTT, Rap Việt 4), AEYES, NAMI Foundation, LOFIVN (Cofounder), FPL (Web Backend, 2026–2028) & HCMC Open University (2017–2021).',
     createdAt: '2026-12-30T00:00:00Z',
   },
   {
